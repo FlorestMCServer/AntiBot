@@ -1,0 +1,8 @@
+name: AntiBot
+version: '1.0'
+main: ru.florestdev.antiBot.AntiBot
+api-version: '1.21'
+prefix: FLORESTANTIBOT
+load: STARTUP
+authors: [ FlorestDev ]
+description: Private FlorestMC's plugin on AntiBot.
